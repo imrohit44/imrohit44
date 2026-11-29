@@ -1,22 +1,22 @@
 {
   "username": "imrohit44",
-  "generated_at": "2026-11-28T15:36:25Z",
+  "generated_at": "2026-11-29T15:37:48Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 3783,
-  "active_days": 360,
+  "total_contributions": 3752,
+  "active_days": 356,
   "avg_per_active_day": 10.5,
   "current_streak": {
-    "length": 139,
+    "length": 140,
     "start": "2026-07-13",
-    "end": "2026-11-28"
+    "end": "2026-11-29"
   },
   "longest_streak": {
-    "length": 139,
+    "length": 140,
     "start": "2026-07-13",
-    "end": "2026-11-28"
+    "end": "2026-11-29"
   },
   "best_day": {
     "date": "2026-08-20",
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-11",
-      "total": 34
+      "total": 1
     },
     {
       "month": "2025-12",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-11",
-      "total": 229
+      "total": 231
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 10
-    },
-    {
-      "date": "2025-11-24",
-      "count": 11
-    },
-    {
-      "date": "2025-11-25",
-      "count": 10
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 1
-    },
-    {
-      "date": "2025-11-29",
-      "count": 1
-    },
     {
       "date": "2025-11-30",
       "count": 1
@@ -1559,7 +1531,11 @@
     },
     {
       "date": "2026-11-28",
-      "count": 2
+      "count": 3
+    },
+    {
+      "date": "2026-11-29",
+      "count": 1
     }
   ]
 }
