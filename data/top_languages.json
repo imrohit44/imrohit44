@@ -1,43 +1,43 @@
 {
   "username": "imrohit44",
-  "fetched_at": "2026-12-06T05:24:40Z",
-  "total_bytes": 31083983,
+  "fetched_at": "2026-12-13T11:16:25Z",
+  "total_bytes": 32710007,
   "languages": [
     {
       "name": "HTML",
-      "bytes": 15492880,
-      "percentage": 49.84,
+      "bytes": 15492953,
+      "percentage": 47.36,
       "color": "#e34c26"
     },
     {
       "name": "C++",
       "bytes": 10024515,
-      "percentage": 32.25,
+      "percentage": 30.65,
       "color": "#f34b7d"
     },
     {
       "name": "Python",
-      "bytes": 4398061,
-      "percentage": 14.15,
+      "bytes": 4405247,
+      "percentage": 13.47,
       "color": "#3572A5"
     },
     {
+      "name": "CSS",
+      "bytes": 1679936,
+      "percentage": 5.14,
+      "color": "#563d7c"
+    },
+    {
       "name": "TypeScript",
-      "bytes": 776253,
-      "percentage": 2.5,
+      "bytes": 894719,
+      "percentage": 2.74,
       "color": "#8A2BE2"
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 212637,
-      "percentage": 0.68,
-      "color": "#FFBD2E"
-    },
-    {
-      "name": "CSS",
-      "bytes": 179637,
-      "percentage": 0.58,
-      "color": "#563d7c"
+      "percentage": 0.65,
+      "color": "#E4405F"
     }
   ]
 }
